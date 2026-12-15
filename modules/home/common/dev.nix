@@ -8,6 +8,7 @@
     vhs
     ncdu
     git-lfs
+    gh
     
     # Gleam
     rebar3
