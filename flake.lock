@@ -272,11 +272,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1793295287,
-        "narHash": "sha256-xTxQip8JIT9n5dEtyk9mRjAvClbcKSBfYRNPDRuR9mw=",
+        "lastModified": 1797379183,
+        "narHash": "sha256-dc807ODYxsEPES/NBWQ9JyTXsjTz+dfKgmCggw5NFr0=",
         "owner": "anddani",
         "repo": "magi",
-        "rev": "5c56697f7c02c0f037dc51d373db148cdbef9585",
+        "rev": "bd6328c975a9ac85a4331f6a9362c5b5c27394e3",
         "type": "github"
       },
       "original": {
