@@ -23,6 +23,8 @@
     home = "/Users/${username}";
   };
 
+  environment.variables.ANDROID_HOME = "/Users/${username}/Library/Android/sdk";
+
   home-manager = {
     useUserPackages = true;
     useGlobalPkgs = true;
