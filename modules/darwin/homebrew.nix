@@ -1,4 +1,4 @@
-{ inputs, username, ... }:
+{ config, inputs, username, ... }:
 {
   imports = [ inputs.nix-homebrew.darwinModules.nix-homebrew ];
 
@@ -19,11 +19,7 @@
   homebrew = {
     enable = true;
 
-    # Keep the tap list in sync with nix-homebrew above.
-    taps = [
-      "homebrew/homebrew-core"
-      "homebrew/homebrew-cask"
-    ];
+    taps = builtins.attrNames config.nix-homebrew.taps;
 
     brews = [ ];
     casks = [
