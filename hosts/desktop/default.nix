@@ -38,7 +38,7 @@
   };
 
   environment.sessionVariables = {
-    FLAKE = "/home/anddani/git/nix-home";
+    FLAKE = "/home/${username}/git/nix-config";
   };
 
   powerManagement.cpuFreqGovernor = "performance";
