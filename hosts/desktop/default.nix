@@ -41,5 +41,6 @@
     FLAKE = "/home/${username}/git/nix-config";
   };
 
+  system.stateVersion = "24.05";
   powerManagement.cpuFreqGovernor = "performance";
 }

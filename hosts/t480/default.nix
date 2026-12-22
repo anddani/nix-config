@@ -4,7 +4,6 @@
   host,
   hostname,
   pkgs,
-  lib,
   ...
 }:
 {
@@ -66,6 +65,5 @@
     backupFileExtension = "hm-backup";
   };
 
-  # This host is new; the shared system.nix pins 24.05 for the desktop
-  system.stateVersion = lib.mkForce "25.11";
+  system.stateVersion = "25.11";
 }
