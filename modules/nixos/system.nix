@@ -34,5 +34,4 @@
   i18n.defaultLocale = "en_US.UTF-8";
   nixpkgs.config.allowUnfree = true;
   services.automatic-timezoned.enable = true;
-  system.stateVersion = "24.05";
 }

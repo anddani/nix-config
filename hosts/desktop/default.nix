@@ -41,5 +41,6 @@
     FLAKE = "/home/anddani/git/nix-home";
   };
 
+  system.stateVersion = "24.05";
   powerManagement.cpuFreqGovernor = "performance";
 }
