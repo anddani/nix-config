@@ -1,6 +1,7 @@
 { ... }:
 {
   imports = [
+    ../workstation.nix
     ./alacritty.nix
     ./aseprite/aseprite.nix
     ./audacious/audacious.nix
