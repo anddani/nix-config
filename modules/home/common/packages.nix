@@ -11,6 +11,9 @@
     file # Show file information
     wget
     htop
+    magi
+    nixd
+    nixfmt
 
     ## Archives
     zip

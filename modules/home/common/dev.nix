@@ -2,9 +2,6 @@
 {
   home.packages = with pkgs; [
     # Essentials
-    magi
-    nixd
-    nixfmt
     vhs
     ncdu
     git-lfs
