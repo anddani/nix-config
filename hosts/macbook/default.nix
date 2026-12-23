@@ -2,11 +2,11 @@
   inputs,
   username,
   hostname,
-  host,
   ...
 }:
 {
   imports = [
+    ../../modules/common/home-manager.nix
     ../../modules/darwin
     inputs.home-manager.darwinModules.home-manager
   ];
@@ -25,28 +25,8 @@
 
   environment.variables.ANDROID_HOME = "/Users/${username}/Library/Android/sdk";
 
-  home-manager = {
-    useUserPackages = true;
-    useGlobalPkgs = true;
-    extraSpecialArgs = {
-      inherit
-        inputs
-        username
-        host
-        hostname
-        ;
-    };
-    users.${username} = {
-      imports = [
-        ../../modules/home/common
-        ../../modules/home/darwin
-        inputs.catppuccin.homeModules.catppuccin
-      ];
-      home.username = "${username}";
-      home.homeDirectory = "/Users/${username}";
-      home.stateVersion = "24.05";
-      programs.home-manager.enable = true;
-    };
-    backupFileExtension = "hm-backup";
+  home-manager.users.${username} = {
+    imports = [ ../../modules/home/darwin ];
+    home.stateVersion = "24.05";
   };
 }

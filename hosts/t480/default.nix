@@ -1,13 +1,12 @@
 {
   inputs,
   username,
-  host,
-  hostname,
   pkgs,
   ...
 }:
 {
   imports = [
+    ../../modules/common/home-manager.nix
     ./hardware-configuration.nix
     ./nixarr.nix
     ./power.nix
@@ -41,28 +40,8 @@
     extraPackages = with pkgs; [ intel-media-driver ];
   };
 
-  home-manager = {
-    useUserPackages = true;
-    useGlobalPkgs = true;
-    extraSpecialArgs = {
-      inherit
-        inputs
-        username
-        host
-        hostname
-        ;
-    };
-    users.${username} = {
-      imports = [
-        ../../modules/home/common
-        inputs.catppuccin.homeModules.catppuccin
-      ];
-      home.username = "${username}";
-      home.homeDirectory = "/home/${username}";
-      home.stateVersion = "25.11";
-      programs.home-manager.enable = true;
-    };
-    backupFileExtension = "hm-backup";
+  home-manager.users.${username} = {
+    home.stateVersion = "25.11";
   };
 
   system.stateVersion = "25.11";

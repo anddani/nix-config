@@ -68,7 +68,6 @@
           modules = [ ./hosts/desktop ];
           specialArgs = {
             inherit self inputs;
-            host = "desktop";
             hostname = "desktop";
             username = "anddani";
           };
@@ -79,7 +78,6 @@
           modules = [ ./hosts/t480 ];
           specialArgs = {
             inherit self inputs;
-            host = "t480";
             hostname = "t480";
             username = "anddani";
           };
@@ -92,7 +90,6 @@
           modules = [ ./hosts/macbook ];
           specialArgs = {
             inherit self inputs;
-            host = "macbook";
             hostname = "Andres-MacBook-Pro";
             username = "andredanielsson";
           };
