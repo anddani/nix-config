@@ -13,7 +13,7 @@ buildGoModule {
   # proxyVendor fetches full module archives (including C sources for CGO
   # tree-sitter bindings) rather than using go mod vendor.
   proxyVendor = true;
-  vendorHash = "sha256-r3HqWWEeE3qtCqun/Pth/eacRLaKysTO3kOJjYxeyNc=";
+  vendorHash = "sha256-HETWmlMx0bUp33z398IgRKgdiDSmxxqY2LHyk06+IpA=";
 
   env.CGO_ENABLED = "1";
 
