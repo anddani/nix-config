@@ -34,6 +34,7 @@
       "kitty"
       "emacs-app"
       "openmtp"
+      "postman"
       "codex"
     ];
 
