@@ -41,5 +41,6 @@
     perl
     tabiew
     lmstudio
+    ngrok
   ];
 }
